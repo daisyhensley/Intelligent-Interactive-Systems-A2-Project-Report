@@ -1,8 +1,7 @@
 # Intelligent Headphones System
 ---
 **Project Status**
-- underline here
-
+---
 **Implemented**
 - Tkinter graphical interface for interactivity within intelligent headphones
 - Listening mode selection (Noise Cancelling, Ambient Mode, Off)
@@ -45,4 +44,4 @@ python main.py
 - Tested a variety of different environmental sound inputs and listening mode to evaluate the simulated system behaviour.
 ---
 **AI Assistance**
-
+- ChatGPT was used for code debugging and checking the README and report structure against the brief providing within the assignment information. Based on the suggestions given, I adapted my code and report throughout the development process.
