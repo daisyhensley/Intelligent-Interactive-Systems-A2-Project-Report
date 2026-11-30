@@ -29,11 +29,12 @@
 - AI assistance tools: ChatGPT used for code debugging
 ---
 **Running and Inspecting the Work**
-'''bash
+```bash
 #1. Clone repository and enter the project directory
 git clone https://github.com/daisyhensley/Intelligent-Interactive-Systems-A2-Project-Report
 #2. Run the application
 python main.py
+```
 ---
 **Running the Prototype**
 - Created Tkinter interface for headphone simulation
