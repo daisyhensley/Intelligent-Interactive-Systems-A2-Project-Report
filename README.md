@@ -1,5 +1,7 @@
 # Intelligent Headphones System
 ---
+Prose count (excluding code): 263 words approx.
+---
 **Project Status**
 ---
 **Implemented**
