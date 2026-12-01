@@ -15,7 +15,7 @@
 - Headphone audio responses - volume adjustments and mode changes, or no change depending on simulated sound and listening mode.
 
 **Planned**
-- Sound priority classification
+- Specific, defined priority classification
 - Real-time environmental sound detection through microphone input
 - Sound classification and system training with machine learning
 - User feedback element to improve accuracy and relevance of detected sounds
@@ -35,8 +35,8 @@ git clone https://github.com/daisyhensley/Intelligent-Interactive-Systems-A2-Pro
 python main.py
 ```
 ---
-**Running the Prototype**
-- Created Tkinter interface for headphone simulation
+**Development Record**
+- Created Tkinter interface for the interactive headphone system simulation
 - Implemented dropdown selection for simulated environmental sound events and headphone listening mode
 - Developed predefined responses for how the system handles and responds to different sounds in different audio modes
 - Added GUI notifications to display the detected sound and system response
