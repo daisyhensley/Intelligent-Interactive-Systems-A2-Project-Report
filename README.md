@@ -33,8 +33,10 @@ Prose count (excluding code): 263 words.
 ```bash
 #1. Clone repository and enter the project directory
 git clone https://github.com/daisyhensley/Intelligent-Interactive-Systems-A2-Project-Report
+
 #2. Enter project directory
 cd Intelligent-Interactive-Systems-A2-Project-Report
+
 #3. Run the application
 python main.py
 ```
