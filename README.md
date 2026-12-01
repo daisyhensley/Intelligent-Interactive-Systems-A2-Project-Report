@@ -8,7 +8,7 @@ Prose count (excluding code): 263 words.
 - Tkinter graphical interface for interactivity within intelligent headphones
 - Listening mode selection (Noise Cancelling, Ambient Mode, Off)
 - Environmental sound selection
-- Notification output on the GUI which display the detected sound and their corresponding system response
+- GUI notifications which display both the detected sound and corresponding system response.
 - Reset controls to restore the simulation to its original state
 
 **Simulated**
